@@ -37,4 +37,15 @@ ANO KOUAO CHRIST EMMANUEL
  commentaires de revue, puis fusionne dans l'ordre HTML, CSS, JavaScript.
 6. Il met ensuite à jour main en local et vérifie l'application.
 Note : projet réalisé seul, à la demande de l'enseignant. Les 4 rôles ci-dessus sont tenus par le même étudiant ANO KOUAO CHRIST EMMANUEL
+## Intégration continue (CI)
+![CI](https://github.com/kouaochristemmanuelano-code
+/groupe-04-taches/actions/workflows/ci.yml/badge.svg)
+À chaque push et pull request, GitHub Actions vérifie la structure du
+projet avec le script tests/verifier.php.
+## Docker
+Construire et lancer l'application avec Docker Compose :
+ docker compose up -d --build
+Puis ouvrir http://localhost:8080 dans le navigateur.
+Pour arrêter l'application :
+ docker compose down
 
